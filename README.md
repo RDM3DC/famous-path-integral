@@ -1,0 +1,43 @@
+# Feynman Path Integral
+
+*Sector-summed partition function with Phase-Lift winding constraint*
+
+**ID:** `famous-path-integral`  
+**Tier:** famous  
+**Units:** OK  
+**Theory:** PASS-WITH-ASSUMPTIONS  
+
+## Equation
+
+$$
+Z=\sum_{w\in\mathbb Z}\int \mathcal D\rho\,\mathcal D\theta_R\,\mathcal D\pi_a\; e^{\frac{i}{\hbar}S_{PL}[\rho,\theta_R,\pi_a]}\;\delta\!\big(\theta_R(T)-\theta_R(0)-2\pi_a w\big)
+$$
+
+## Description
+
+Feynman's path integral reformulated with Phase-Lift coordinates. The sum over winding sectors w replaces the standard sum over paths, and the delta function enforces quantized phase returns. Each sector contributes independently.
+
+## Assumptions
+
+- The Phase-Lift measure D[ρ,θ_R,π_a] is well-defined.
+- The sector sum converges or is regularized consistently.
+- S_PL is specified concretely for the system.
+
+## Repository Structure
+
+```
+images/       # Visualizations, plots, diagrams
+derivations/  # Step-by-step derivations and proofs
+simulations/  # Computational models and code
+data/         # Numerical data, experimental results
+notes/        # Research notes and references
+```
+
+## Links
+
+- [TopEquations Leaderboard](https://rdm3dc.github.io/TopEquations/leaderboard.html)
+- [TopEquations Main Repo](https://github.com/RDM3DC/TopEquations)
+- [Certificates](https://rdm3dc.github.io/TopEquations/certificates.html)
+
+---
+*Part of the [TopEquations](https://github.com/RDM3DC/TopEquations) project.*
